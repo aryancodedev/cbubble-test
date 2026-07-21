@@ -378,7 +378,7 @@ export default function WaitlistForm({ onSuccess }) {
             whileHover={!isLoading ? { x: 8 } : {}}
             transition={{ type: 'spring', stiffness: 300, damping: 20 }}
           >
-            {isLoading ? 'Joining...' : 'join waitlist'} <span>➔</span>
+            {isLoading ? 'slaying...' : 'I am Ready to Slay ✨'} <span>➔</span>
           </motion.button>
         </motion.div>
       </motion.form>
